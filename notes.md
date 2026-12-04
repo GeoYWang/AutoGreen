@@ -3,7 +3,6 @@
 - seed note 3
 - seed note 4
 - seed note 5
-- seed note 6
 - seed note 7
 - seed note 8
 - seed note 9
